@@ -1,7 +1,7 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "PerzaanLive",
+    "username": "ToiletMaster",
     "password": "",
     "type": "offline"
   },
@@ -30,9 +30,9 @@
       "repeat": true,
       "repeat-delay": 500,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Perzaan Gaming!",
-        "I like to play Minecraft!"
+        "Chalo Sister ke paas!",
+        "Oyy, boshar jaygay boshbi na!",
+        "Eyy eyy, dara chobi tuile sister ke diye ashi"
       ]
     },
     "chat-log": true,
