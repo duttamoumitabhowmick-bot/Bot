@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "SMSSMP9.aternos.me:52544",
+    "ip": "SMSSMP9.aternos.me",
     "port": 52544,
     "version": "1.21.11"
   },
